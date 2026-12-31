@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-31T00:11:53Z",
+  "ranAt": "2026-12-31T13:50:45Z",
   "results": [
     {
       "key": "dji-mini-5-pro",
@@ -8,7 +8,7 @@
       "blocked": false,
       "price": null,
       "method": null,
-      "htmlLen": 85003
+      "htmlLen": 85002
     }
   ]
 }
